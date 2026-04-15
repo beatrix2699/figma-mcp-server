@@ -1,0 +1,4 @@
+# Copy this file to .dev.vars and fill in your values
+# .dev.vars is used by Wrangler for local development secrets (never commit .dev.vars)
+
+FIGMA_API_KEY=your_figma_personal_access_token_here
