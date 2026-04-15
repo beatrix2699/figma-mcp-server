@@ -3,7 +3,7 @@
  * https://developers.cloudflare.com/workers/wrangler/configuration/
  */
 {
-	"$schema": "node_modules/wrangler/config-schema.json",
+	"$schema": "https://json.schemastore.org/wrangler.json",
 	"name": "figma-mcp-server",
 	"main": "src/index.ts",
 	"compatibility_date": "2025-03-10",
@@ -22,10 +22,7 @@
 			}
 		]
 	},
-	"vars": {
-		"FIGMA_API_KEY": ""
-	},
-	"observability": {
+"observability": {
 		"enabled": true
 	}
 }
